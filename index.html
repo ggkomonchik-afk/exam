@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="container">
+    <h1>Каталог фильмов</h1>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container">
+
+    <div class="card">
+      <div class="form-row">
+        <input type="text" class="title-input" placeholder="Название фильма">
+
+        <select class="genre-input">
+          <option value="">Жанр</option>
+          <option>Фантастика</option>
+          <option>Драма</option>
+          <option>Боевик</option>
+          <option>Триллер</option>
+        </select>
+
+        <input type="number" class="rating-input" placeholder="Рейтинг 0-10" step="0.1">
+
+        <input type="text" class="image-input" placeholder="URL картинки">
+
+        <button class="add-btn">Добавить</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Список фильмов:</h2>
+      <div class="movie-list"></div>
+    </div>
+
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
